@@ -7,6 +7,13 @@ authors:
     family-names: Al-Shubeilat
     orcid: "https://orcid.org/0009-0005-3147-0691"
 repository-code: "https://github.com/faresnov/silvervault-ios"
-url: "https://faresnov.com/engineering"
+url: "https://faresnov.com/software/silvervault-ios"
 license: MIT
 version: "0.2.0-preview.1"
+date-released: 2026-12-25
+keywords:
+  - "inventory-management"
+  - "ios"
+  - "precious-metals"
+  - "swift"
+  - "swiftui"
