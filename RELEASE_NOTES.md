@@ -3,7 +3,7 @@
 SwiftUI source preview with a separately testable inventory model and explicit JSON export.
 
 - Foundation-only inventory model with validation and duplicate checking
-- Model smoke checks executed on a macOS runner before release
+- Model smoke checks executed on a Swift-enabled Ubuntu runner before release
 - Explicit share-sheet JSON export
 - Preserved local-only holdings and source-only iOS preview
 
