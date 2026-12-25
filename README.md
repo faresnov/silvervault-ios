@@ -1,5 +1,7 @@
 # SilverVault iOS
 
+**Swift inventory model and iOS source preview.** Native iOS UI has not been built or verified.
+
 [![Automated release](https://github.com/faresnov/silvervault-ios/actions/workflows/release.yml/badge.svg)](https://github.com/faresnov/silvervault-ios/actions/workflows/release.yml) [![Releases](https://img.shields.io/github/v/release/faresnov/silvervault-ios?include_prereleases)](https://github.com/faresnov/silvervault-ios/releases)
 
 A newly written SwiftUI inventory tracker for precious-metal holdings. Add and remove lots, enter a manual reference price per troy ounce, calculate total fine troy ounces and mark-to-reference value, and store your entries locally in UserDefaults. No accounts, live market feeds, networking, investment signals or seeded personal holdings.
@@ -20,3 +22,9 @@ SwiftUI source preview with a separately testable inventory model and explicit J
 - [Engineering tutorial & reference](docs/ENGINEERING_GUIDE.md)
 - [Changelog](CHANGELOG.md)
 - [Contribution guide](CONTRIBUTING.md)
+
+## Explore related projects
+
+- [SilverVault Pro](https://github.com/faresnov/silvervault-pro) — Desktop source preview and browser inventory calculator
+
+[All projects and visual demos](https://faresnov.com/#open-source) · [Report an issue](https://github.com/faresnov/silvervault-ios/issues) · [Contribution guide](CONTRIBUTING.md). Please use only fictional reproductions when filing issues.
